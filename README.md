@@ -1,94 +1,51 @@
-<h1 align="center">Hey 👋 I'm Sebastian</h1>
-<h3 align="center">Backend Developer @ Mercado Libre · Game Dev · Based in Argentina 🇦🇷</h3>
+# Sebastian Luser
 
----
+**Backend & AI Engineer** · Go microservices and LLM-powered products · Buenos Aires, Argentina (UTC-3)
 
-## 🧠 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sebastian-luser)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sebastianv.08.2000@gmail.com)
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=flat&logo=itchdotio&logoColor=white)](https://sebas-luser.itch.io/)
 
-I'm a Software Developer based in Argentina, currently working at **Mercado Libre** as part of the Shipping & Logistics team. I contribute to the development and maintenance of core backend microservices that support vehicle tracking, travel assignments, and order flow management across first and last mile operations. My work involves API design, performance monitoring, and cross-service integration.
+I build backend services and AI features that run in production. I have 4 years of experience, mostly in Go, and I work with agent workflows and Claude Code every day.
 
-Alongside my backend work, I’m also a **Game Developer and Game Designer**, focused on systems design, gameplay logic, and narrative structure. I’m currently in the development of **Retruco al Diablo**, a supernatural PvE card game inspired by the rules and bluffing mechanics of Argentine Truco.
+## Experience
 
-I’m passionate about designing deep, balanced gameplay systems and writing clean, scalable code to bring complex mechanics.
+### Educabot · Semi Senior Developer
+*Feb 2026 - Present*
 
+AI products for K-12 education.
 
----
+- Go microservices that generate lessons, coordination documents and curricula with LLM integration.
+- AI tutoring web applications, with Python, TypeScript and React.
 
-## 🔧 Tech Stack
+### Mercado Libre · Software Developer
+*Nov 2023 - Jan 2026*
 
-<div align="center">
-  <!-- Backend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="Go" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="SQL" />
+Shipping & Logistics: shipment tracking for first and last mile operations.
 
-  <!-- Frontend -->
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS" />
+- Go microservices for travels, assignments and logistics tracking.
+- Backend-for-Frontend services, event processing with Apache Kafka, on-call and production incidents.
 
-  <!-- Game Dev -->
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="Unity" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="40" alt="Unreal Engine" />
-  <img width="12" />
-</div>
+## Projects
 
+### [Not a Skill Issue](https://github.com/SebastianLuser/not-a-skill-issue)
+My open source repo of skill profiles for LLM coding agents. It installs only the skills, agents, rules and hooks that match your stack into **Claude Code** and **Codex CLI**: 450+ skills and 100+ agents.
 
----
+```bash
+npx not-a-skill-issue install
+```
 
-## 🚀 Featured Projects
+### [Rollgeon](https://store.steampowered.com/app/4889850/) · Co-Founder & Game Designer
+A turn-based roguelike dice-builder by **3AM Studio**, with combat inspired by Generala, a classic Argentine dice game. Coming to Steam in 2027.
 
-| Project | Description |
-|--------|-------------|
-| 🃏 [**Retruco al Diablo**](https://github.com/SebastianLuser/retruco_al_diablo_3d) | PvP supernatural card game inspired by *Argentine Truco*, featuring bluff mechanics, dynamic weapon drops, and Unity-based AI. |
-| 🐺 [**Odiseo: Corazones en Conflicto**](https://github.com/SebastianLuser/odiseo_corazones_en_conflicto) | Narrative adventure about identity, resistance, and memory. Built with Unity, custom dialogue systems, and stylized 2D/3D art. |
-| 🎭 [**Decidit – Aasimar**](https://github.com/FDelocca2305/Decidit-Aasimar) | Collaborative surreal narrative prototype focused on choice and atmosphere. |
-| 🚚 [**Mercado Libre**](https://www.mercadolibre.com) | Building core backend services for the Shipping & Logistics team, focused on travel management, order flows, and vehicle assignments across first and last mile operations. |
+## Tech stack
 
----
+**Languages:** Go · TypeScript · Python · C# / .NET · SQL
 
-## 📈 GitHub Stats
+**AI:** LLM integration · RAG and embeddings · agent workflows · MCP · Claude Code
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SebastianLuser&show_icons=true&theme=radical" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SebastianLuser&layout=compact&theme=radical" height="160"/>
-</p>
+**Data and messaging:** PostgreSQL · MySQL · SQL Server · DynamoDB · Apache Kafka
 
----
+**Infra and observability:** Docker · Kubernetes · AWS · GCP · Terraform · GitHub Actions · Datadog · Grafana
 
-## 🌐 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sebastian-luser-a19494204/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:sebastianv.08.2000@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/SebastianLuser" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://sebas-luser.itch.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Itch.io" />
-  </a>
-</p>
-
----
+**Frontend and game dev:** React · Vite · Unity · Unreal Engine 5
